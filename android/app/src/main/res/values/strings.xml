@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">vnseea.webview</string>
+    <string name="title_activity_main">vnseea.webview</string>
+    <string name="package_name">com.vnseea.webview</string>
+    <string name="custom_url_scheme">com.vnseea.webview</string>
+</resources>
